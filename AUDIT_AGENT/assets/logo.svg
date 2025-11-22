@@ -1,0 +1,58 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2A1A5E"/>
+      <stop offset="100%" stop-color="#0D0520"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Cercle principal -->
+  <circle cx="256" cy="256" r="250" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="245" fill="none" stroke="#7B4CC2" stroke-width="10"/>
+
+  <!-- Texte RDI -->
+  <text x="50%" y="145" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="72" fill="#EFEFFF" font-weight="700">
+    RDI
+  </text>
+
+  <!-- Barre séparatrice -->
+  <rect x="156" y="170" width="200" height="6" rx="3" fill="#A58BD6"/>
+
+  <!-- Texte Audit Web -->
+  <text x="50%" y="250" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="48" fill="#F0F0FF">
+    Audit Web
+  </text>
+
+  <!-- Icône ultra-minimale d’audit web -->
+  <g transform="translate(151,295)">
+    <!-- Page web -->
+    <rect x="0" y="0" width="210" height="120" rx="10"
+          fill="#00242a" stroke="#1a7a8a" stroke-width="8"/>
+
+    <!-- barre onglets -->
+    <rect x="0" y="0" width="210" height="25" rx="10" fill="#05333a"/>
+    <circle cx="20" cy="13" r="4" fill="#1a7a8a"/>
+    <circle cx="38" cy="13" r="4" fill="#1a7a8a"/>
+    <circle cx="56" cy="13" r="4" fill="#1a7a8a"/>
+
+    <!-- lignes contenu -->
+    <rect x="25" y="45" width="120" height="10" rx="3" fill="#1a7a8a"/>
+    <rect x="25" y="70" width="90" height="10" rx="3" fill="#1a7a8a"/>
+
+    <!-- check minimaliste -->
+    <g transform="translate(155,80)">
+      <circle cx="0" cy="0" r="18" stroke="#1a7a8a" stroke-width="5" fill="none"/>
+      <path d="M -6 -1 l 5 7 l 10 -14"
+            stroke="#1a7a8a" stroke-width="5"
+            fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- slider identitaire RDI Dev -->
+  <circle cx="166" cy="443" r="11" fill="#E5E5FF"/>
+  <rect x="175" y="440" width="162" height="6" rx="3" fill="#E5E5FF"/>
+  <circle cx="346" cy="443" r="11" fill="#E5E5FF"/>
+  <circle cx="256" cy="443" r="14" fill="#1a7a8a"/>
+</svg>
